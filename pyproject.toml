@@ -1,0 +1,4 @@
+[project]
+name = "tojog"
+version = "0.1.0"
+description = "tojog: compact log utility for ip subnet (python)"
